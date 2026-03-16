@@ -1,230 +1,261 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-    <meta charset="utf-8">
-    <link rel="stylesheet" href="index.css">
-      <title>La Dolce Vita</title>
-      <link rel="icon" href="2.png" type="image/png">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ── TITLE & META SEO ── -->
+  <title>La Carte – La Dolce Vita | Menu Restaurant Italien Côte d'Azur</title>
+  <meta name="description" content="Découvrez la carte de La Dolce Vita : pizzas artisanales, pâtes fraîches, risottos, tiramisu della casa et vins italiens. Restaurant sur place, Côte d'Azur.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://resto-italien.vercel.app/menu.html">
+
+  <!-- ── OPEN GRAPH ── -->
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://resto-italien.vercel.app/menu.html">
+  <meta property="og:title"       content="La Carte – La Dolce Vita | Restaurant Italien Côte d'Azur">
+  <meta property="og:description" content="Pizzas, pâtes, risottos, desserts et vins italiens. Consultez notre carte complète en ligne.">
+  <meta property="og:image"       content="https://resto-italien.vercel.app/image/Pizza-Margherita.jpg">
+  <meta property="og:locale"      content="fr_FR">
+
+  <!-- ── TWITTER CARD ── -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="La Carte – La Dolce Vita">
+  <meta name="twitter:description" content="Pizzas artisanales, pâtes fraîches, tiramisu maison. Menu complet en ligne.">
+  <meta name="twitter:image"       content="https://resto-italien.vercel.app/image/Pizza-Margherita.jpg">
+
+  <!-- ── FAVICON ── -->
+  <link rel="icon" type="image/png" href="image/2.png">
+
+  <!-- ── CSS ── -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- ── SCHEMA.ORG JSON-LD ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Menu",
+    "name": "La Carte – La Dolce Vita",
+    "url": "https://resto-italien.vercel.app/menu.html",
+    "inLanguage": "fr",
+    "hasMenuSection": [
+      {
+        "@type": "MenuSection",
+        "name": "Plats",
+        "hasMenuItem": [
+          { "@type": "MenuItem", "name": "Pizza Margherita artisanale",  "offers": { "@type": "Offer", "price": "13.00", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Feta Pasta aux champignons", "offers": { "@type": "Offer", "price": "15.50", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Risotto ai funghi porcini",   "offers": { "@type": "Offer", "price": "16.50", "priceCurrency": "EUR" } }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Entrées",
+        "hasMenuItem": [
+          { "@type": "MenuItem", "name": "Salade caprese",            "offers": { "@type": "Offer", "price": "8.50",  "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Burrata & tomates cerises", "offers": { "@type": "Offer", "price": "9.50",  "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Carpaccio de bœuf",         "offers": { "@type": "Offer", "price": "10.50", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Arancini siciliens",        "offers": { "@type": "Offer", "price": "8.00",  "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Soupe minestrone maison",   "offers": { "@type": "Offer", "price": "7.50",  "priceCurrency": "EUR" } }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Desserts",
+        "hasMenuItem": [
+          { "@type": "MenuItem", "name": "Tiramisu della casa",         "offers": { "@type": "Offer", "price": "7.50", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Panna cotta fruits rouges",  "offers": { "@type": "Offer", "price": "6.50", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Glace artisanale (2 boules)","offers": { "@type": "Offer", "price": "5.50", "priceCurrency": "EUR" } }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Apéritifs",
+        "hasMenuItem": [
+          { "@type": "MenuItem", "name": "Bruschetta al pomodoro", "offers": { "@type": "Offer", "price": "7.00",  "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Antipasto misto",        "offers": { "@type": "Offer", "price": "12.50", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Olives & focaccia",      "offers": { "@type": "Offer", "price": "6.00",  "priceCurrency": "EUR" } }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Boissons",
+        "hasMenuItem": [
+          { "@type": "MenuItem", "name": "Eau San Pellegrino 50cl",       "offers": { "@type": "Offer", "price": "3.50", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Soda italien citron/orange",    "offers": { "@type": "Offer", "price": "4.00", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Verre de Chianti 12cl",         "offers": { "@type": "Offer", "price": "6.50", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Limoncello Il Convento",        "offers": { "@type": "Offer", "price": "6.00", "priceCurrency": "EUR" } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 
-<header>
+<body class="menu_html">
 
+<!-- ══ NAVIGATION ══ -->
+<nav class="nav active-nav" aria-label="Navigation principale">
+  <ul class="navbar active-nav">
+    <li><a href="index.html"         class="menu-link active-nav">Home</a></li>
+    <li><a href="menu.html"          class="menu-link active-nav">La carte</a></li>
+    <li><a href="history.html"       class="menu-link active-nav">À propos</a></li>
+    <li><a href="index.html#Contact" class="menu-link active-nav">Contact</a></li>
+  </ul>
+</nav>
 
-
-
-
-<nav class="nav active-nav">
-
-            
-              <ul class="navbar active-nav">
-             
-                <li class="menu-content active-nav ">
-                  <a href="index.html" class="menu-link active-nav ">Home</a>
-                </li>
-                 <li class="menu-content active-nav ">
-                  <a href="menu.html" class="menu-link active-nav ">La carte</a>
-                </li>
-                 <li class="menu-content  active-nav">
-                  <a href="history.html" class="menu-link active-nav "> A propos</a>
-                </li>
-                <li class="menu-content active-nav">
-                 <a href="index.html#Contact" class="menu-link active-nav">Contact</a>
-                </li>
-           </ul> 
+<!-- ══ HERO MENU ══ -->
+<header class="hero_menu">
+  <div class="imgpart-menu">
+    <div class="img_menu_hero">
+      <img src="image/bannieres-pizza-illustration-nourriture-illustration-style-gravure-bois-fond-tableau_281653-545.webp"
+           alt="Illustration carte du restaurant La Dolce Vita – cuisine italienne"
+           loading="eager">
+      <div class="text-hero_menu">
+        <h2>Une carte aux saveurs d'Italie</h2>
+        <h1>La Carte</h1>
       </div>
-  </nav> 
-
-
-
-
-
-
-
-
-
-
-    <section class="hero_menu">
-
-                       
-        <div class="imgpart-menu">
-                             
-              
-            <div class="img_menu_hero">
-                <img src="image/bannieres-pizza-illustration-nourriture-illustration-style-gravure-bois-fond-tableau_281653-545.webp" >
-           
-                   <div class="text-hero_menu">
-                        <h2>Une carte aux saveurs d’Italie</h2>
-                        <h1>La Carte</h1>
-                    </div>
-           
-            </div>   
-        </div>  
-              
-     
-            
-        </div>
-    </section>
-         
+    </div>
+  </div>
 </header>
 
+<!-- ══ MENU ══ -->
+<main aria-label="Carte du restaurant La Dolce Vita">
+  <div class="column-menu">
 
+    <!-- Plats + Entrées + Desserts + Apéritifs -->
+    <div class="Card_menu">
 
+      <section aria-labelledby="titre-plats">
+        <h2 class="titleCard_plat" id="titre-plats">Plats</h2>
+        <div class="Container-content_menu">
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Pizza Margherita artisanale</p>
+            <p class="text_menu-content prix">13,00 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Feta Pasta aux champignons</p>
+            <p class="text_menu-content prix">15,50 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Risotto ai funghi porcini</p>
+            <p class="text_menu-content prix">16,50 €</p>
+          </div>
+        </div>
+      </section>
 
+      <section aria-labelledby="titre-entrees">
+        <h2 class="titleCard" id="titre-entrees">Entrées</h2>
+        <div class="Container-content_menu">
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Salade caprese</p>
+            <p class="text_menu-content prix">8,50 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Burrata &amp; tomates cerises</p>
+            <p class="text_menu-content prix">9,50 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Carpaccio de bœuf</p>
+            <p class="text_menu-content prix">10,50 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Arancini siciliens</p>
+            <p class="text_menu-content prix">8,00 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Soupe minestrone maison</p>
+            <p class="text_menu-content prix">7,50 €</p>
+          </div>
+        </div>
+      </section>
 
+      <section aria-labelledby="titre-desserts">
+        <h2 class="titleCard" id="titre-desserts">Desserts</h2>
+        <div class="Container-content_menu">
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Tiramisu della casa</p>
+            <p class="text_menu-content prix">7,50 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Panna cotta fruits rouges</p>
+            <p class="text_menu-content prix">6,50 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Glace artisanale (2 boules)</p>
+            <p class="text_menu-content prix">5,50 €</p>
+          </div>
+        </div>
+      </section>
 
-    <main class="menu_html">    
-
-            <div class="column-menu">
-            
-                                                                   
-                    <div class="Card_menu">                                                
-                                <h2 class="titleCard_plat">Plats</h2>
-
-                                <div class="Container-content_menu">
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Pizza Margherita artisanale</p>
-                                        <p class="text_menu-content prix">13,00 €</p>
-                                    </div>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Feta Pasta aux champignons</p>
-                                        <p class="text_menu-content prix">15,50 €</p>
-                                    </div>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Risotto ai funghi porcini</p>
-                                        <p class="text_menu-content prix">16,50 €</p>
-                                    </div>
-                                </div>
-                            
-                                <div class="Container-content_menu">
-                                    <h2 class="titleCard">Entrées</h2>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Salade caprese</p>
-                                        <p class="text_menu-content prix">8,50 €</p>
-                                    </div>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Burrata & tomates cerises</p>
-                                        <p class="text_menu-content prix">9,50 €</p>
-                                    </div>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Carpaccio de bœuf</p>
-                                        <p class="text_menu-content prix">10,50 €</p>
-                                    </div>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Arancini siciliens</p>
-                                        <p class="text_menu-content prix">8,00 €</p>
-                                    </div>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Soupe minestrone maison</p>
-                                        <p class="text_menu-content prix">7,50 €</p>
-                                    </div>
-                                </div>
-                            
-                                <div class="Container-content_menu">
-                                    <h2 class="titleCard">Desserts</h2>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Tiramisu della casa</p>
-                                        <p class="text_menu-content prix">7,50 €</p>
-                                    </div>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Panna cotta fruits rouges</p>
-                                        <p class="text_menu-content prix">6,50 €</p>
-                                    </div>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Glace artisanale (2 boules)</p>
-                                        <p class="text_menu-content prix">5,50 €</p>
-                                    </div>
-                                </div>
-                            
-                            
-                            <div class="Container-content_menu">
-                                    <h2 class="titleCard">Apéritifs</h2>
-
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Bruschetta al pomodoro</p>
-                                        <p class="text_menu-content prix">7,00 €</p>
-                                    </div>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Antipasto misto</p>
-                                        <p class="text_menu-content prix">12,50 €</p>
-                                    </div>
-                                
-                                    <div class="row_carte_prix-text">
-                                        <p class="text_menu-content">Olives & focaccia maison</p>
-                                        <p class="text_menu-content prix">6,00 €</p>
-                                    </div>
-                            </div>
-                    </div>
-                    <div class="Card_menu">
-                                    <div class="Container-content_menu">
-                                        <div class="Container-content_menu">
-                                            <h2 class="titleCard">Boissons</h2>
-                                        
-                                            <div class="row_carte_prix-text">
-                                                <p class="text_menu-content">Eau minérale San Pellegrino (50 cl)</p>
-                                                <p class="text_menu-content prix">3,50 €</p>
-                                            </div>
-                                        
-                                            <div class="row_carte_prix-text">
-                                                <p class="text_menu-content">Soda italien (citron, orange sanguine)</p>
-                                                <p class="text_menu-content prix">4,00 €</p>
-                                            </div>
-                                        
-                                            <div class="row_carte_prix-text">
-                                                <p class="text_menu-content">Verre de Chianti (12 cl)</p>
-                                                <p class="text_menu-content prix">6,50 €</p>
-                                            </div>
-                                        
-                                            <div class="row_carte_prix-text">
-                                                <p class="text_menu-content">Limoncello Il Convento</p>
-                                                <p class="text_menu-content prix">6,00 €</p>
-                                            </div>
-                                        
-                                        </div>
-                                    </div>
-                                
-
-                                <!-- SUPPLÉMENTS (hors Card_menu) -->
-                                <div class="Container-content_menu">
-                                    <div class="Container-content_menu">
-                                        <h2 class="titleCard">Suppléments</h2>
-                                    
-                                        <div class="row_carte_prix-text">
-                                            <p class="text_menu-content">Mozzarella</p>
-                                            <p class="text_menu-content prix">+1,50 €</p>
-                                        </div>
-                                    
-                                        <div class="row_carte_prix-text">
-                                            <p class="text_menu-content">Olives</p>
-                                            <p class="text_menu-content prix">+1,00 €</p>
-                                        </div>
-                                    
-                                        <div class="row_carte_prix-text">
-                                            <p class="text_menu-content">Sauce piquante</p>
-                                            <p class="text_menu-content prix">+0,80 €</p>
-                                        </div>
-                                    </div>
-                                </div>
-
-                    </div>  
+      <section aria-labelledby="titre-aperitifs">
+        <h2 class="titleCard" id="titre-aperitifs">Apéritifs</h2>
+        <div class="Container-content_menu">
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Bruschetta al pomodoro</p>
+            <p class="text_menu-content prix">7,00 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Antipasto misto</p>
+            <p class="text_menu-content prix">12,50 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Olives &amp; focaccia maison</p>
+            <p class="text_menu-content prix">6,00 €</p>
+          </div>
+        </div>
+      </section>
     </div>
-</main>   
-<body>
 
+    <!-- Boissons + Suppléments -->
+    <div class="Card_menu">
+      <section aria-labelledby="titre-boissons">
+        <h2 class="titleCard" id="titre-boissons">Boissons</h2>
+        <div class="Container-content_menu">
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Eau minérale San Pellegrino (50 cl)</p>
+            <p class="text_menu-content prix">3,50 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Soda italien (citron, orange sanguine)</p>
+            <p class="text_menu-content prix">4,00 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Verre de Chianti (12 cl)</p>
+            <p class="text_menu-content prix">6,50 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Limoncello Il Convento</p>
+            <p class="text_menu-content prix">6,00 €</p>
+          </div>
+        </div>
+      </section>
 
- <script src="index.js"></script>
+      <section aria-labelledby="titre-supplements">
+        <h2 class="titleCard" id="titre-supplements">Suppléments</h2>
+        <div class="Container-content_menu">
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Mozzarella</p>
+            <p class="text_menu-content prix">+1,50 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Olives</p>
+            <p class="text_menu-content prix">+1,00 €</p>
+          </div>
+          <div class="row_carte_prix-text">
+            <p class="text_menu-content">Sauce piquante</p>
+            <p class="text_menu-content prix">+0,80 €</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </div>
+</main>
+
+<script src="index.js"></script>
 </body>
+</html>
+
 
 </html>
