@@ -1,190 +1,286 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Dolce Vita</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" href="image/2.png" type="image/png">
-    <link rel="stylesheet" href="index.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-     integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/> 
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ── TITLE & META SEO ── -->
+  <title>La Dolce Vita – Restaurant Italien Côte d'Azur | Pizzas & Pâtes Maison</title>
+  <meta name="description" content="Restaurant italien authentique sur la Côte d'Azur depuis 1999. Pizzas artisanales au feu de bois, pâtes fraîches, glaces maison. Terrasse 90 couverts. Réservation au 06-XX-68-84-66.">
+  <meta name="keywords" content="restaurant italien côte d'azur, pizza artisanale, pâtes fraîches, La Dolce Vita, restaurant Côte-d'Azur, tiramisu, risotto, glace italienne">
+  <meta name="author" content="La Dolce Vita">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://resto-italien.vercel.app/">
+
+  <!-- ── OPEN GRAPH ── -->
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://resto-italien.vercel.app/">
+  <meta property="og:title"       content="La Dolce Vita – Restaurant Italien Côte d'Azur">
+  <meta property="og:description" content="Pizzas artisanales, pâtes fraîches et glaces maison. Restaurant sur place, terrasse 90 couverts. Côte d'Azur.">
+  <meta property="og:image"       content="https://resto-italien.vercel.app/image/terrasse.png">
+  <meta property="og:locale"      content="fr_FR">
+  <meta property="og:site_name"   content="La Dolce Vita">
+
+  <!-- ── TWITTER CARD ── -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="La Dolce Vita – Restaurant Italien Côte d'Azur">
+  <meta name="twitter:description" content="Pizzas artisanales, pâtes fraîches et glaces maison sur la Côte d'Azur.">
+  <meta name="twitter:image"       content="https://resto-italien.vercel.app/image/terrasse.png">
+
+  <!-- ── FAVICON ── -->
+  <link rel="icon"             type="image/png" href="image/2.png">
+  <link rel="apple-touch-icon"                  href="image/1.png">
+
+  <!-- ── FONTS ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- ── CSS ── -->
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- ── SCHEMA.ORG JSON-LD ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "La Dolce Vita",
+    "description": "Restaurant italien authentique sur la Côte d'Azur depuis 1999. Pizzas artisanales, pâtes fraîches, glaces maison et terrasse 90 couverts.",
+    "url": "https://resto-italien.vercel.app/",
+    "logo": "https://resto-italien.vercel.app/image/1.png",
+    "image": "https://resto-italien.vercel.app/image/terrasse.png",
+    "telephone": "+33-6-XX-68-84-66",
+    "email": "eclassangame79@gmail.com",
+    "foundingDate": "1999",
+    "servesCuisine": ["Italienne", "Pizza", "Pâtes fraîches"],
+    "priceRange": "€€",
+    "currenciesAccepted": "EUR",
+    "hasMap": "https://www.google.com/maps",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue Chanteuil",
+      "addressRegion": "Côte-d'Azur",
+      "addressCountry": "FR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "12:00", "closes": "14:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "19:00", "closes": "22:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday"],
+        "opens": "19:00", "closes": "23:00"
+      }
+    ],
+    "sameAs": ["https://www.instagram.com/"],
+    "hasMenu": "https://resto-italien.vercel.app/menu.html",
+    "acceptsReservations": "True"
+  }
+  </script>
 </head>
-  
+
 <body>
 
+<!-- ══ HERO ══ -->
 <header class="hero">
-  <img src="image/terrasse.png" alt="Restaurant Italien" class="hero-image">
-  <img src="image/1.png" alt="symbole La dolce Vita" class="hero-title">
-  <button class="myButton">Réserver<br>06-XX-68-84-66</button> 
+  <img src="image/terrasse.png"
+       alt="Terrasse du restaurant La Dolce Vita, Côte d'Azur"
+       class="hero-image"
+       loading="eager">
+  <img src="image/1.png"
+       alt="Logo La Dolce Vita – restaurant italien"
+       class="hero-title">
+  <button class="myButton" aria-label="Réserver une table au 06-XX-68-84-66">
+    Réserver<br>06-XX-68-84-66
+  </button>
 </header>
 
-<nav class="nav active-nav">
+<!-- ══ NAVIGATION ══ -->
+<nav class="nav active-nav" aria-label="Navigation principale">
   <ul class="navbar active-nav">
-    <li class="menu-content active-nav">
-      <a href="index.html" class="menu-link active-nav">Home</a>
-    </li>
-    <li class="menu-content active-nav">
-      <a href="menu.html" class="menu-link active-nav">La carte</a>
-    </li>
-    <li class="menu-content active-nav">
-      <a href="history.html" class="menu-link active-nav"> A propos</a>
-    </li>
-    <li class="menu-content active-nav">
-      <a href="index.html#Contact" class="menu-link active-nav">Contact</a>
-    </li>
-  </ul> 
-</nav> 
+    <li><a href="index.html"     class="menu-link active-nav">Home</a></li>
+    <li><a href="menu.html"      class="menu-link active-nav">La carte</a></li>
+    <li><a href="history.html"   class="menu-link active-nav">À propos</a></li>
+    <li><a href="index.html#Contact" class="menu-link active-nav">Contact</a></li>
+  </ul>
+</nav>
 
+<!-- ══ SECTION THÈMES ══ -->
 <div class="containerJaune">
-  <div class="section-jaune">
+  <section class="section-jaune" aria-label="Nos spécialités">
     <h1>Que faisons-nous !</h1>
     <div class="img-positionTheme">
       <div class="card-plat">
         <p>PIZZA</p>
-        <img src="image/Pizza-Margherita.jpg" alt="pizza" class="imgtheme">
+        <img src="image/Pizza-Margherita.jpg"
+             alt="Pizza Margherita artisanale au feu de bois"
+             class="imgtheme"
+             loading="lazy">
       </div>
       <div class="card-plat">
         <p>GLACE</p>
-        <img src="image/glace.jpg" alt="glace" class="imgtheme">
+        <img src="image/glace.jpg"
+             alt="Glace italienne artisanale en pot en biscuit"
+             class="imgtheme"
+             loading="lazy">
       </div>
       <div class="card-plat">
-        <p>PATE</p>
-        <img src="image/pate.png" alt="pate" class="imgtheme">
+        <p>PÂTES</p>
+        <img src="image/pate.png"
+             alt="Pâtes fraîches artisanales italiennes"
+             class="imgtheme"
+             loading="lazy">
       </div>
     </div>
-  </div>
+  </section>
 </div>
 
 <div class="image-plat-scroll"></div>
 
-<section class="section">
-    <h1>MENU</h1>
-    <H2>Vous pouvez uniquement manger sur place !</H2>
-    <button id="myButton">Découvrir la carte</button>
-    <div class="slider">
-      <img src="image/pate-bolognaise .jpg" class="img__slider active">
-      <img src="image/riz.png" class="img__slider active">
-      <img src="image/glace-cone.jpg" class="img__slider active">
-      <img src="image/bruschette-al-pomodoro.jpg" class="img__slider active">
-      <img src="image/soda.png" class="img__slider active">
-      <div class="suivant">
-        <i class="fa-solid fa-angles-right"></i>
-      </div>
-      <div class="precedant">
-        <i class="fa-solid fa-angles-left"></i>
-      </div>
+<!-- ══ SECTION MENU / SLIDER ══ -->
+<section class="section" aria-label="Notre menu">
+  <h2>MENU</h2>
+  <p>Vous pouvez uniquement manger sur place !</p>
+  <button id="myButton">Découvrir la carte</button>
+  <div class="slider" role="region" aria-label="Diaporama de nos plats">
+    <img src="image/pate-bolognaise .jpg" alt="Pâtes bolognaise maison"          class="img__slider active" loading="lazy">
+    <img src="image/riz.png"              alt="Risotto aux champignons porcini"   class="img__slider"        loading="lazy">
+    <img src="image/glace-cone.jpg"       alt="Glace italienne en cornet"         class="img__slider"        loading="lazy">
+    <img src="image/bruschette-al-pomodoro.jpg" alt="Bruschetta al pomodoro"      class="img__slider"        loading="lazy">
+    <img src="image/soda.png"             alt="Soda italien citron orange sanguine" class="img__slider"      loading="lazy">
+    <div class="suivant"  role="button" aria-label="Image suivante">
+      <i class="fa-solid fa-angles-right" aria-hidden="true"></i>
     </div>
+    <div class="precedant" role="button" aria-label="Image précédente">
+      <i class="fa-solid fa-angles-left" aria-hidden="true"></i>
+    </div>
+  </div>
 </section>
 
-<div class="container-specialite-position">
+<!-- ══ SPÉCIALITÉS ══ -->
+<section class="container-specialite-position" aria-label="Nos spécialités phares">
   <div class="text-specialite-position">
     <h2>Les spécialités</h2>
     <h3>Plats faits depuis 1870</h3>
   </div>
   <div class="container">
     <div class="part">
-      <div class="part-card">
-        <h2 class="text-title">pizza</h2>
-        <p class="text">Pâte artisanale tout droit sortie du fourneau avec ingrédients </p>
-        <img src="image/photo-pizza(1).png" class="image-food">
-      </div>
-      <div class="part-card">
+      <article class="part-card">
+        <h3 class="text-title">Pizza</h3>
+        <p class="text">Pâte artisanale tout droit sortie du fourneau avec ingrédients frais</p>
+        <img src="image/photo-pizza(1).png"
+             alt="Pizza artisanale La Dolce Vita sortie du fourneau"
+             class="image-food"
+             loading="lazy">
+      </article>
+      <article class="part-card">
         <h3 class="text-title">Feta Pasta aux Champignons</h3>
         <p class="text">Goûtez au plat phare du restaurant retravaillé depuis sa création pour vous faire voyager à travers l'Italie</p>
-        <img src="image/pate.png" class="image-food">
-      </div>
-      <div class="part-card">
-        <h2 class="text-title">glace</h2>
-        <p class="text">Glace avec un pot en biscuit qui se mange, cette glace concentre plein de saveurs différentes </p>
-        <img src="image/glace.jpg" class="image-food">
-      </div>
+        <img src="image/pate.png"
+             alt="Feta Pasta aux champignons, plat phare de La Dolce Vita"
+             class="image-food"
+             loading="lazy">
+      </article>
+      <article class="part-card">
+        <h3 class="text-title">Glace</h3>
+        <p class="text">Glace avec un pot en biscuit qui se mange, cette glace concentre plein de saveurs différentes</p>
+        <img src="image/glace.jpg"
+             alt="Glace artisanale italienne en pot de biscuit"
+             class="image-food"
+             loading="lazy">
+      </article>
     </div>
   </div>
-</div>
+</section>
 
-<div class="lieux-horaire-restaurent-content" id="Contact">
-    <h1 class="title-content-lieux-resto">Où nous trouver</h1> 
-    <section class="lieux-horaire-restaurent-content-wrap">
-      <div class="column-horaire-global">
-        <div class="reponsive-section-map_img">
-          <div class="column_image-horraire" id="part-image_fotter">
-            <img src="image/La dolce Vita-Cote d'azur.jpeg" alt="restaurant la dolce Vita-Cote d'azure">
-          </div>
-          <div class="ou-nous-trouver-columnR">
-            <div class="mp-containerR">
-              <iframe class="iframeR"
-                src="https://www.google.com/maps/embed?pb=!4v1770470706079!6m8!1m7!1stFNDHkNayaWGwm641Huneg!2m2!1d43.12088577721357!2d5.943182039278367!3f96.50224760516633!4f59.00270794625757!5f0.7820865974627469"
-                style="border:0;" 
-                allowfullscreen="" 
-                loading="lazy" 
-                referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
-            </div>
-            <div class="content-adresseR">
-              <h2>adresse</h2>
-              <p>Côte-d'azure</p>
-            </div>
-          </div>
+<!-- ══ CONTACT / LOCALISATION ══ -->
+<section class="lieux-horaire-restaurent-content" id="Contact" aria-label="Nous trouver et horaires">
+  <h2 class="title-content-lieux-resto">Où nous trouver</h2>
+  <div class="lieux-horaire-restaurent-content-wrap">
+    <div class="column-horaire-global">
+      <div class="reponsive-section-map_img">
+        <div class="column_image-horraire" id="part-image_fotter">
+          <img src="image/La dolce Vita-Cote d'azur.jpeg"
+               alt="Façade du restaurant La Dolce Vita, Côte d'Azur"
+               loading="lazy">
         </div>
-        <div class="column-horraire">
-          <h2>Horaires</h2>
-          <p>Lundi à Vendredi : 12h00 - 14h30 et 19h00 - 22h30</p>
-          <p>Samedi : 19h00 - 23h00</p>
-          <p>Dimanche : Fermé</p>
+        <div class="ou-nous-trouver-columnR">
+          <div class="mp-containerR">
+            <iframe class="iframeR"
+              title="Localisation La Dolce Vita sur Google Maps"
+              src="https://www.google.com/maps/embed?pb=!4v1770470706079!6m8!1m7!1stFNDHkNayaWGwm641Huneg!2m2!1d43.12088577721357!2d5.943182039278367!3f96.50224760516633!4f59.00270794625757!5f0.7820865974627469"
+              style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <address class="content-adresseR">
+            <h3>Adresse</h3>
+            <p>Côte-d'Azur</p>
+          </address>
         </div>
       </div>
-
-      <div class="ou-nous-trouver-column">
-        <div class="map-container">
-          <iframe 
-            src="https://www.google.com/maps/embed?pb=!4v1770470706079!6m8!1m7!1stFNDHkNayaWGwm641Huneg!2m2!1d43.12088577721357!2d5.943182039278367!3f96.50224760516633!4f59.00270794625757!5f0.7820865974627469"
-            style="border:0;" 
-            allowfullscreen="" 
-            loading="lazy" 
-            referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
-        </div>
-        <div class="content-adresse">
-          <h2>adresse</h2>
-          <p>Côte-d'azure</p>
-        </div>
+      <div class="column-horraire">
+        <h3>Horaires</h3>
+        <p>Lundi à Vendredi : 12h00 – 14h30 et 19h00 – 22h30</p>
+        <p>Samedi : 19h00 – 23h00</p>
+        <p>Dimanche : Fermé</p>
       </div>
-    </section>
-</div> 
+    </div>
 
+    <div class="ou-nous-trouver-column">
+      <div class="map-container">
+        <iframe
+          title="Carte La Dolce Vita – Restaurant Italien Côte d'Azur"
+          src="https://www.google.com/maps/embed?pb=!4v1770470706079!6m8!1m7!1stFNDHkNayaWGwm641Huneg!2m2!1d43.12088577721357!2d5.943182039278367!3f96.50224760516633!4f59.00270794625757!5f0.7820865974627469"
+          style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+      <address class="content-adresse">
+        <h3>Adresse</h3>
+        <p>Côte-d'Azur</p>
+      </address>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
 <footer class="footer">
   <div class="footer-review-bar">
     <h2>Notez-nous</h2>
-    <div class="stars">⭐⭐⭐⭐⭐</div>
-    <a href="https://www.google.com/maps" target="_blank">Laisser un avis</a>
+    <div class="stars" aria-label="5 étoiles">⭐⭐⭐⭐⭐</div>
+    <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">
+      Laisser un avis Google
+    </a>
   </div>
-  <div class="contenue-footer">        
+  <div class="contenue-footer">
     <div class="contenue-footer-reseau">
-      <h4>Suivez-nous:  </h4>
-      <a href="https://www.instagram.com/" target="_blank">
-        <img src="image/instagram.png" width="30px" height="30px" alt="Instagram">
+      <h4>Suivez-nous :</h4>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+         aria-label="Instagram La Dolce Vita">
+        <img src="image/instagram.png" width="30" height="30" alt="Instagram">
       </a>
-    </div>   
-    <div class="footer-divider"></div>
-    <div class="footer-column">
+    </div>
+    <div class="footer-divider" aria-hidden="true"></div>
+    <address class="footer-column">
       <h3>Partenaire</h3>
       <p>📍 Rue Chanteuil, Côte-d'Azur</p>
-      <p>📞 06-04-10-12-76</p>
+      <p>📞 <a href="tel:+33604101276">06-04-10-12-76</a></p>
       <a href="mailto:eclassangame79@gmail.com">Pour un partenariat : Contactez-nous</a>
-    </div>
+    </address>
   </div>
   <div class="copy-right">
-    <div class="identity">
-      <p>
-         © 2026 La Dolce Vita. Tous droits réservés.
-         Site créé par Eidan Miled
-      </p>
-    </div>
+    <small class="identity">
+      © 2026 La Dolce Vita. Tous droits réservés. — Site créé par Eidan Miled
+    </small>
   </div>
 </footer>
 
